@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("https://www.designboom.com/wp-content/uploads/2015/09/ezgif-4234234318.gif");  
+    background-size: cover;        /* Makes image cover full screen */
+    background-position: center;   /* Keeps image centered */
+    background-repeat: no-repeat;  /* Prevents repeating */
+    background-attachment: fixed;  /* Optional: makes it stay fixed while scrolling */
+}
+
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
